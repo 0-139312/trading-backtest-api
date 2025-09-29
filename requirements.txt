@@ -1,0 +1,33 @@
+# API Framework
+fastapi
+uvicorn[standard]
+
+# Banco de Dados & ORM
+sqlalchemy==2.0.23
+alembic
+psycopg2-binary
+
+# Configurações
+python-dotenv
+
+# Docker
+docker
+
+# Data
+yfinance
+pandas
+
+# Backtesting
+backtrader
+matplotlib
+
+# Scheduling
+apscheduler
+
+# Testing
+pytest
+pytest-cov # Para gerar o relatório de cobertura
+
+# Notebooks & Plotting
+jupyterlab
+plotly # Para gráficos interativos

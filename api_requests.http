@@ -1,0 +1,29 @@
+GET http://127.0.0.1:8000/health
+
+
+GET http://127.0.0.1:8000/health/db
+
+
+POST http://127.0.0.1:8000/backtests/run
+Content-Type: application/json
+
+{
+  "ticker": "ITUB4.SA",
+  "start_date": "2022-01-01",
+  "end_date": "2023-12-31",
+  "strategy_type": "sma_cross",
+  "strategy_params": {
+    "fast": 21,
+    "slow": 50
+  }
+}
+
+
+GET http://127.0.0.1:8000/backtests/
+
+
+GET http://127.0.0.1:8000/backtests/?skip=20&limit=20
+
+
+# @name getResults
+GET http://127.0.0.1:8000/backtests/{{backtest_id}}/results
